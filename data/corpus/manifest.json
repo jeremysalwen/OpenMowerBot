@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-24T12:54:07.952Z",
-  "messageCount": 117191,
-  "attachmentMessageCount": 7302,
-  "attachmentCount": 9032,
-  "attachmentBytes": 10045469507,
+  "generatedAt": "2026-12-25T12:40:22.211Z",
+  "messageCount": 117194,
+  "attachmentMessageCount": 7303,
+  "attachmentCount": 9033,
+  "attachmentBytes": 10046596063,
   "dateRange": {
     "after": "2022-03-29T17:34:24.652-04:00",
-    "before": "2026-12-23T20:55:55.677+00:00"
+    "before": "2026-12-25T09:23:20.098+00:00"
   },
   "guilds": {},
   "channels": {
@@ -24,7 +24,7 @@
     "958481126882680902": {
       "id": "958481126882680902",
       "name": "open-mower",
-      "count": 10555
+      "count": 10558
     },
     "958734489293574255": {
       "id": "958734489293574255",
@@ -7766,7 +7766,7 @@
     "976812133125861386": {
       "id": "976812133125861386",
       "name": "Apehaenger",
-      "count": 6570
+      "count": 6571
     },
     "565311547619147781": {
       "id": "565311547619147781",
@@ -13656,7 +13656,7 @@
     "275309362153783306": {
       "id": "275309362153783306",
       "name": "Carnival Fantasy",
-      "count": 10
+      "count": 12
     },
     "214534901884649474": {
       "id": "214534901884649474",
